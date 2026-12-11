@@ -4,7 +4,7 @@
 
 **Software Engineer — Red Hat / IBM**
 
-Apache Kafka · Kubernetes · Developer Tooling
+Streamshub · Strimzi · Kubernetes
 
 </div>
 
@@ -12,9 +12,9 @@ Apache Kafka · Kubernetes · Developer Tooling
 
 ## About
 
-I work on the **StreamsHub** ecosystem — tooling around **Apache Kafka®** on **Kubernetes**, including the StreamsHub console and Helm-based deployments. Day to day that means Java services, Kubernetes operators and the occasional TypeScript frontend.
+I work on **[StreamsHub Console](https://github.com/streamshub/console)**, a web UI for managing **Apache Kafka®** clusters — cluster health, topics and messages, consumer groups, and node details — with optional integration into **Strimzi** for clusters running on Kubernetes. Next.js frontend, a Java/Quarkus API, and the Kubernetes operator that ties it all together.
 
-Outside of work I build small, focused **DIY tools with Python and Rust** — usually to make a Raspberry Pi do something useful or automate something in real life so I don't have to think about it again.
+Outside of work I build small, focused DIY tools mainly with Python and Rust — usually to make a Raspberry Pi do something useful or automate something in real life so I don't have to think about it again.
 
 - 🌐 Blog: [codelybasis.space](https://codelybasis.space)
 
